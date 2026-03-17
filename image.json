@@ -2,5 +2,5 @@
   "prompt": "A dimly lit master tailor's workshop, shot on medium format film. Centre frame: a dress form wearing a suit jacket that has been fitted to an extreme, almost obsessive degree — hundreds of tailor's pins pressed into the fabric, the silhouette distorted and irregular, conforming to every idiosyncratic bump and asymmetry of one specific body. The fabric pulls and gathers in strange ways, hyper-contoured, over-worked. It is technically precise but visibly unwearable for any other shape. Behind it, slightly out of focus, a rack of plain, clean, well-cut jackets hang — simple, smooth, generalizable. Dust motes in the air. The tailor is absent. Warm tungsten light. No text, no labels, no diagrams, no annotations, no floating elements. Photorealistic. Cinematic.",
   "model": "DALL-E 3",
   "concept": "overfitting",
-  "metaphor": "A suit tailored with obsessive precision to one body's every irregularity — perfect for that body, unwearable for any other — mirrors a model that memorizes training data and cannot generalize."
+  "metaphor": "A suit pinned obsessively to one body's every irregularity — perfect for that person, unwearable by anyone else — like a model that memorizes but cannot generalize."
 }
